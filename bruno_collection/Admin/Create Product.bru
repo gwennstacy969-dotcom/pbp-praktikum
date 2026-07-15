@@ -1,0 +1,21 @@
+meta {
+  name: Create Product
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:5000/api/products
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Nasi Goreng Spesial",
+    "price": 25000,
+    "stock": 50,
+    "category_id": 1,
+    "image_url": "https://example.com/nasi-goreng.jpg"
+  }
+}

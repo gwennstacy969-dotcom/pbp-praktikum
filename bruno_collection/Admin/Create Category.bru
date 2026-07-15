@@ -1,0 +1,17 @@
+meta {
+  name: Create Category
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:5000/api/categories
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Minuman"
+  }
+}

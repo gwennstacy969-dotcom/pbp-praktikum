@@ -1,0 +1,21 @@
+meta {
+  name: Update Product
+  type: http
+  seq: 10
+}
+
+put {
+  url: http://localhost:5000/api/products/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Nasi Goreng Ekstra Telur",
+    "price": 30000,
+    "stock": 45,
+    "category_id": 1,
+    "image_url": "https://example.com/nasi-goreng-baru.jpg"
+  }
+}

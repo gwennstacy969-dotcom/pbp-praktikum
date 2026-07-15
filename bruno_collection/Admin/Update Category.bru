@@ -1,0 +1,17 @@
+meta {
+  name: Update Category
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:5000/api/categories/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "Makanan Spesial"
+  }
+}
